@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sina-osint"
+version = "6.4.0"
+description = "CPU-first, Street-View-free, QA-gated open-source visual geolocation engine"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "certifi",
+    "duckdb",
+    "fabdem",
+    "geopandas",
+    "numpy",
+    "onnxruntime",
+    "opencv-python-headless",
+    "osmnx",
+    "pandas",
+    "pillow",
+    "pyproj",
+    "pystac-client",
+    "quackosm",
+    "rapidocr-onnxruntime",
+    "rasterio",
+    "requests",
+    "rich",
+    "scipy",
+    "ShadowFinder",
+    "shapely",
+    "suncalc",
+    "timezonefinder",
+    "typer",
+    "websocket-client",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+audio = ["faster-whisper>=1.1"]
+
+[project.scripts]
+sina-osint = "sina_osint.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["sina_osint*"]

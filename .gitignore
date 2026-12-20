@@ -1,0 +1,49 @@
+# Python / environment / build artifacts
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+*.log
+
+# Local agent & runtime state
+.agent/
+
+# Private case media & large local datasets/models
+cases/
+files/
+data/
+data/gba_lod1_cache/
+data/fabdem/
+data/tile_cache/
+data/models/
+
+# Raw media & binary geospatial/model artifacts
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.wav
+*.parquet
+*.pbf
+*.tif
+*.onnx
+*.npz
+
+# Credentials, secrets, and local ground-truth files
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+*.dat
+.sina_osint*
+
+# Allow only sanitized technical demo plots in docs/assets/
+!docs/assets/
+!docs/assets/*.png
